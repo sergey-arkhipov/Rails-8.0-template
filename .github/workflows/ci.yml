@@ -75,7 +75,7 @@ jobs:
           ruby-version: .ruby-version
           bundler-cache: true
       # Install bun
-      - uses: oven-sh/setup-bun@v1
+      - uses: oven-sh/setup-bun@v2
 
       - name: Prepare assets and database for tests
         run: |
